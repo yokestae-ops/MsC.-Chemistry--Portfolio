@@ -1,4 +1,7 @@
+Duraiyammal S – M.Sc. Chemistry  Portfolio
+
 About Me
+
 My name is Duraiyammal S. I am a postgraduate Chemistry student with an academic background in Chemistry and research experience in phytochemicals, natural products and sustainable functional materials.
 
 I am interested in Analytical Chemistry, Green Chemistry, Laboratory Techniques, Industrial Chemistry and Research & Development.
